@@ -11,7 +11,7 @@ I build open tools and practices for rural America. I come to the work from fede
 - **[TrueCounty](https://www.truecounty.io)** · [truecounty.io](https://www.truecounty.io)
   A shared public record of all 3,144 U.S. counties, built from federal data on people, hospitals, roads, broadband, and hazards. Every figure carries its source and date. It ranks each county against its peers, shows what needs attention, and records predictions before decisions so they can be graded in public.
 - **[Get Rural America Done](https://github.com/khaaliswooden-max/grad56)** · [getruralamericadone.com](https://getruralamericadone.com)
-  A rural health and Critical Access Hospital modernization practice covering all 56 U.S. states and territories. It runs *Grid & Grain*, a free public-education series. *You decide it together. We help get it done.*
+  The family behind RuralSim and TrueCounty, covering all 56 U.S. states and territories. It runs *Grid & Grain*, a free public-education series. *You decide it together. We help get it done.*
 
 > RuralSim is a free, open-source project by Aldrich K. Wooden, Sr., founder of Get Rural America Done.  
 > Simulated, screening-grade results with assumed parameters. Decision support, not a finding.

@@ -1,5 +1,7 @@
 ### Aldrich K. Wooden, Sr. · Khaalis
 
+Also published as Aldrich Khaalis Wooden, Sr. and known as Khaalis Wooden.
+
 **Every rural community sees its choices first, and decides them together.**
 
 I build open tools and practices for rural America. I come to the work from federal acquisition, compliance, and IT infrastructure, by way of the U.S. Army and logistics work in Kuwait and Iraq.
@@ -31,4 +33,4 @@ Papers on SSRN, including *Prompt-Driven Conceptual Modeling*, the *XdoP Benchma
 
 #### Find me
 
-[LinkedIn](https://www.linkedin.com/in/aldrich-k-wooden-mba-380336305) · [ORCID](https://orcid.org/0009-0004-7679-5142) · [ruralsim.io](https://ruralsim.io) · [truecounty.io](https://www.truecounty.io)
+[Profile](https://getruralamericadone.com/aldrich-khaalis-wooden) · [LinkedIn](https://www.linkedin.com/in/aldrich-k-wooden-mba-380336305) · [ORCID](https://orcid.org/0009-0004-7679-5142) · [ruralsim.io](https://ruralsim.io) · [truecounty.io](https://www.truecounty.io)
